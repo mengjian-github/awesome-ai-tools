@@ -72,6 +72,8 @@
 
 16. [AI Profile Pictures](https://www.aiprofilepictures.com/) 👉 Generate 200+ AI-enhanced photos of yourself
 
+16a. [HeadshotCraft](https://headshotcraft.com/) 👉 Turn one selfie into 50+ studio-quality AI headshots for LinkedIn, resumes, and team pages in under 2 minutes.
+
 17. [AI Puppy](https://imagined-with.ai/ai-puppy) 👉 Turn your dog into a unique piece of art.
 
 18. [AI Puppy](https://apps.apple.com/be/app/ai-puppy/id1659610716) 👉 With AI Puppy, you can create 120 unique new photos of your dog!
